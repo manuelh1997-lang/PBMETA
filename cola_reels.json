@@ -1,9 +1,27 @@
 [
   {
-    "id": "ejemplo_001",
-    "video_path": "Limpios_VE/ejemplo_limpio.mp4",
-    "caption": "¿Cuál fue el primer juego de Pokémon que terminaste al 100%? 👇",
-    "fecha_programada": "2026-12-01 18:00",
+    "id": "yt_short_02",
+    "video_path": "Limpios_VE/YT_Short_02_limpio.mp4",
+    "caption": "Adelantados a su época, no hay discusión 😎🔥\n\n¿Qué juego de Pokémon sientes que estaba años luz adelante? 👇\n\n#pokemon #pokemonmemes #pokemonfans #nostalgiagamer #nintendo",
+    "fecha_programada": "2026-11-29 13:58",
+    "publicado": false,
+    "media_id": null,
+    "publicado_en": null
+  },
+  {
+    "id": "tiktok_09",
+    "video_path": "Limpios_VE/TikTok_09_limpio.mp4",
+    "caption": "Me arrepiento de no haberlo jugado antes 😭🎮\n\n¿Cuál Pokémon descubriste tarde y te terminó encantando? 👇\n\n#pokemon #gameboyadvance #nintendo3ds #nostalgiagamer #juegosretro",
+    "fecha_programada": "2026-11-29 18:00",
+    "publicado": false,
+    "media_id": null,
+    "publicado_en": null
+  },
+  {
+    "id": "nostalgia_07",
+    "video_path": "Limpios_VE/Nostalgia_07_limpio.mp4",
+    "caption": "Caminar por Ciudad Iris de noche sigue siendo pura paz 🌙✨\n\n¿Con qué música de Pokémon te quedas para siempre? 👇\n\n#pokemon #johto #nostalgiagamer #juegosclasicos #pokemonfans",
+    "fecha_programada": "2026-11-29 20:00",
     "publicado": false,
     "media_id": null,
     "publicado_en": null
