@@ -1,6 +1,7 @@
 [
   {
     "id": "yt_short_02",
+    "cuenta": "poketbox",
     "video_path": "Limpios_VE/YT_Short_02_limpio.mp4",
     "caption": "Adelantados a su época, no hay discusión 😎🔥\n\n¿Qué juego de Pokémon sientes que estaba años luz adelante? 👇\n\n#pokemon #pokemonmemes #pokemonfans #nostalgiagamer #nintendo",
     "fecha_programada": "2026-11-29 13:58",
@@ -10,6 +11,7 @@
   },
   {
     "id": "tiktok_09",
+    "cuenta": "poketbox",
     "video_path": "Limpios_VE/TikTok_09_limpio.mp4",
     "caption": "Me arrepiento de no haberlo jugado antes 😭🎮\n\n¿Cuál Pokémon descubriste tarde y te terminó encantando? 👇\n\n#pokemon #gameboyadvance #nintendo3ds #nostalgiagamer #juegosretro",
     "fecha_programada": "2026-11-29 18:00",
@@ -19,11 +21,152 @@
   },
   {
     "id": "nostalgia_07",
+    "cuenta": "poketbox",
     "video_path": "Limpios_VE/Nostalgia_07_limpio.mp4",
     "caption": "Caminar por Ciudad Iris de noche sigue siendo pura paz 🌙✨\n\n¿Con qué música de Pokémon te quedas para siempre? 👇\n\n#pokemon #johto #nostalgiagamer #juegosclasicos #pokemonfans",
     "fecha_programada": "2026-11-29 20:00",
     "publicado": true,
     "media_id": "18136246907507450",
     "publicado_en": "2026-11-29 20:01:31"
+  },
+  {
+    "id": "lb_01",
+    "cuenta": "linkbox",
+    "video_path": "Limpios_VE/LB_01_7712283271324896530_limpio.mp4",
+    "caption": "El humor de Zelda siempre termina pegando distinto 😂\n\nCuál fue el momento más random que te pasó jugando?\n\n#zelda #zeldamemes #thelegendofzelda #humorgamer #nintendo",
+    "fecha_programada": "2026-12-01 00:03",
+    "publicado": false,
+    "media_id": null,
+    "publicado_en": null
+  },
+  {
+    "id": "lb_02",
+    "cuenta": "linkbox",
+    "video_path": "Limpios_VE/LB_02_7609333306445827342_limpio.mp4",
+    "caption": "40 años desde que salió el primero en 1986 y sigue siendo una locura lo vigente que está.\n\nCon cuál Zelda arrancaste?\n\n#zelda #thelegendofzelda #nostalgiagamer #nintendo #juegosclasicos",
+    "fecha_programada": "2026-12-01 14:00",
+    "publicado": false,
+    "media_id": null,
+    "publicado_en": null
+  },
+  {
+    "id": "lb_03",
+    "cuenta": "linkbox",
+    "video_path": "Limpios_VE/LB_03_7342227462585126177_limpio.mp4",
+    "caption": "Es imposible escuchar la música del Bosque Perdido y no acordarse de la infancia 🌲\n\nTodavía te sabes el camino de memoria sin perderte?\n\n#zelda #ocarinaoftime #n64 #nostalgiagamer #juegosretro",
+    "fecha_programada": "2026-12-01 18:00",
+    "publicado": false,
+    "media_id": null,
+    "publicado_en": null
+  },
+  {
+    "id": "lb_04",
+    "cuenta": "linkbox",
+    "video_path": "Limpios_VE/LB_04_7491166002382671134_limpio.mp4",
+    "caption": "Entrar al Mercado de Hyrule en Ocarina of Time en su época se sentía como un mundo vivo de verdad.\n\nPreferías recorrerlo de día o de noche con los perros?\n\n#zelda #ocarinaoftime #nintendo64 #nostalgiagamer #juegosclasicos",
+    "fecha_programada": "2026-12-01 20:00",
+    "publicado": false,
+    "media_id": null,
+    "publicado_en": null
+  },
+  {
+    "id": "lb_05",
+    "cuenta": "linkbox",
+    "video_path": "Limpios_VE/LB_05_7417498190590594337_limpio.mp4",
+    "caption": "Cuando un Guardián te fija desde la otra punta del mapa y empieza a sonar el piano 😂\n\nA quién más le dio un susto la primera vez que le pasó?\n\n#zelda #breathofthewild #zeldabotw #zeldamemes #humorgamer",
+    "fecha_programada": "2026-12-01 22:00",
+    "publicado": false,
+    "media_id": null,
+    "publicado_en": null
+  },
+  {
+    "id": "lb_06",
+    "cuenta": "linkbox",
+    "video_path": "Limpios_VE/LB_06_7520358611747376392_limpio.mp4",
+    "caption": "La vida es prestada y en Hyrule hay que disfrutarla, no hay de otra 😂\n\nDe los cuatro campeones cuál es tu favorito?\n\n#zelda #breathofthewild #zeldamemes #thelegendofzelda #humorgamer",
+    "fecha_programada": "2026-12-02 00:00",
+    "publicado": false,
+    "media_id": null,
+    "publicado_en": null
+  },
+  {
+    "id": "lb_07",
+    "cuenta": "linkbox",
+    "video_path": "Limpios_VE/LB_07_7628099048834157831_limpio.mp4",
+    "caption": "Hay juegos que te los puedes pasar diez veces y nunca se sienten viejos 🎮\n\nCuál es ese Zelda al que siempre terminas volviendo?\n\n#zelda #thelegendofzelda #nostalgiagamer #nintendo #gaming",
+    "fecha_programada": "2026-12-02 14:00",
+    "publicado": false,
+    "media_id": null,
+    "publicado_en": null
+  },
+  {
+    "id": "lb_08",
+    "cuenta": "linkbox",
+    "video_path": "Limpios_VE/LB_08_7234196563633933573_limpio.mp4",
+    "caption": "No hay forma de ver esto y no soltar una risa 😂\n\nQué es lo más absurdo que te salió haciendo experimentos en Zelda?\n\n#zelda #zeldamemes #humorgamer #thelegendofzelda #nintendo",
+    "fecha_programada": "2026-12-02 18:00",
+    "publicado": false,
+    "media_id": null,
+    "publicado_en": null
+  },
+  {
+    "id": "lb_09",
+    "cuenta": "linkbox",
+    "video_path": "Limpios_VE/LB_09_7397359351612067105_limpio.mp4",
+    "caption": "A veces lo mejor de Hyrule es frenar un rato y quedarse escuchando la música.\n\nCuál es tu zona favorita de Ocarina of Time?\n\n#zelda #ocarinaoftime #zeldaedit #nostalgiagamer #nintendo",
+    "fecha_programada": "2026-12-02 20:00",
+    "publicado": false,
+    "media_id": null,
+    "publicado_en": null
+  },
+  {
+    "id": "lb_10",
+    "cuenta": "linkbox",
+    "video_path": "Limpios_VE/LB_10_7681755571204214033_limpio.mp4",
+    "caption": "Farmeando aura desde el 2000, nadie le compite a Link 😎\n\nQué versión de Link tiene mejor diseño para ti?\n\n#zelda #link #thelegendofzelda #zeldamemes #nostalgiagamer",
+    "fecha_programada": "2026-12-02 22:00",
+    "publicado": false,
+    "media_id": null,
+    "publicado_en": null
+  },
+  {
+    "id": "lb_11",
+    "cuenta": "linkbox",
+    "video_path": "Limpios_VE/LB_11_7676837357378686228_limpio.mp4",
+    "caption": "Pocas sagas han evolucionado tan bien sin perder su esencia ❤️\n\nCon qué generación de Zelda te quedas?\n\n#zelda #thelegendofzelda #nintendo #nostalgiagamer #gaming",
+    "fecha_programada": "2026-12-03 14:00",
+    "publicado": false,
+    "media_id": null,
+    "publicado_en": null
+  },
+  {
+    "id": "lb_12",
+    "cuenta": "linkbox",
+    "video_path": "Limpios_VE/LB_12_7416079672288595243_limpio.mp4",
+    "caption": "A Link to the Past en Super Nintendo sigue siendo una joya intocable.\n\nLo llegaste a jugar en consola o en emulador?\n\n#zelda #alinktothepast #snes #juegosretro #nostalgiagamer",
+    "fecha_programada": "2026-12-03 20:00",
+    "publicado": false,
+    "media_id": null,
+    "publicado_en": null
+  },
+  {
+    "id": "lb_13",
+    "cuenta": "linkbox",
+    "video_path": "Limpios_VE/LB_13_7595740538695978261_limpio.mp4",
+    "caption": "Prendo el velador y pasa esto 😭\n\nCuántas veces te explotó algo en la cara jugando Breath of the Wild?\n\n#zelda #breathofthewild #zeldamemes #humorgamer #nintendo",
+    "fecha_programada": "2026-12-03 22:00",
+    "publicado": false,
+    "media_id": null,
+    "publicado_en": null
+  },
+  {
+    "id": "lb_14",
+    "cuenta": "linkbox",
+    "video_path": "Limpios_VE/LB_14_7495559436140924178_limpio.mp4",
+    "caption": "La clásica que todo fan tuvo que responder más de una vez 😂\n\nCuántas veces te tocó explicar que el de verde es Link y no Zelda?\n\n#zelda #tearsofthekingdom #breathofthewild #zeldamemes #humorgamer",
+    "fecha_programada": "2026-12-04 20:00",
+    "publicado": false,
+    "media_id": null,
+    "publicado_en": null
   }
 ]
