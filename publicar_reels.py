@@ -77,14 +77,30 @@ def start_cloudflared_tunnel(port: int, timeout: int = 30) -> tuple[subprocess.P
     return proc, public_url
 
 
-def create_reel_container(video_url: str, caption: str) -> str:
-    endpoint = f"https://graph.facebook.com/{API_VERSION}/{IG_USER_ID}/media"
+def get_account_credentials(cuenta: str | None) -> tuple[str, str]:
+    name = (cuenta or "poketbox").strip().lower()
+    if name in {"poketbox", "poketbox.app", "default"}:
+        uid, tok = IG_USER_ID, IG_ACCESS_TOKEN
+        if not uid or not tok:
+            raise ValueError("Faltan IG_USER_ID o IG_ACCESS_TOKEN para poketbox.")
+        return uid, tok
+
+    suffix = name.replace("@", "").replace(".", "_").upper()
+    uid = os.getenv(f"IG_USER_ID_{suffix}", "").strip()
+    tok = os.getenv(f"IG_ACCESS_TOKEN_{suffix}", "").strip()
+    if not uid or not tok:
+        raise ValueError(f"Faltan IG_USER_ID_{suffix} o IG_ACCESS_TOKEN_{suffix} para la cuenta '{cuenta}'.")
+    return uid, tok
+
+
+def create_reel_container(ig_user_id: str, access_token: str, video_url: str, caption: str) -> str:
+    endpoint = f"https://graph.facebook.com/{API_VERSION}/{ig_user_id}/media"
     payload = {
         "media_type": "REELS",
         "video_url": video_url,
         "caption": caption,
         "share_to_feed": "true",
-        "access_token": IG_ACCESS_TOKEN,
+        "access_token": access_token,
     }
     resp = requests.post(endpoint, data=payload, timeout=30)
     data = resp.json()
@@ -93,9 +109,9 @@ def create_reel_container(video_url: str, caption: str) -> str:
     return data["id"]
 
 
-def wait_for_container(creation_id: str, max_wait: int = 300, interval: int = 8) -> None:
+def wait_for_container(access_token: str, creation_id: str, max_wait: int = 300, interval: int = 8) -> None:
     endpoint = f"https://graph.facebook.com/{API_VERSION}/{creation_id}"
-    params = {"fields": "status_code,status", "access_token": IG_ACCESS_TOKEN}
+    params = {"fields": "status_code,status", "access_token": access_token}
     start = time.time()
 
     while time.time() - start < max_wait:
@@ -114,11 +130,11 @@ def wait_for_container(creation_id: str, max_wait: int = 300, interval: int = 8)
     raise TimeoutError(f"El contenedor {creation_id} superó el tiempo máximo de espera.")
 
 
-def publish_reel(creation_id: str) -> str:
-    endpoint = f"https://graph.facebook.com/{API_VERSION}/{IG_USER_ID}/media_publish"
+def publish_reel(ig_user_id: str, access_token: str, creation_id: str) -> str:
+    endpoint = f"https://graph.facebook.com/{API_VERSION}/{ig_user_id}/media_publish"
     payload = {
         "creation_id": creation_id,
-        "access_token": IG_ACCESS_TOKEN,
+        "access_token": access_token,
     }
     resp = requests.post(endpoint, data=payload, timeout=30)
     data = resp.json()
@@ -154,9 +170,6 @@ def resolve_remote_url(item: dict) -> str | None:
 
 
 def process_due_reels() -> None:
-    if not IG_USER_ID or not IG_ACCESS_TOKEN:
-        raise ValueError("Faltan IG_USER_ID o IG_ACCESS_TOKEN en variables de entorno o .env")
-
     queue = load_queue()
     if not queue:
         print("La cola está vacía.")
@@ -195,10 +208,12 @@ def process_due_reels() -> None:
                 rel_url_path = video_file.relative_to(BASE_DIR).as_posix()
                 video_url = f"{public_base_url}/{quote(rel_url_path)}"
 
-            print(f"Publicando {item.get('id', 'reel')} desde {video_url}...")
-            creation_id = create_reel_container(video_url, item.get("caption", ""))
-            wait_for_container(creation_id)
-            media_id = publish_reel(creation_id)
+            cuenta = item.get("cuenta", "poketbox")
+            ig_user_id, access_token = get_account_credentials(cuenta)
+            print(f"Publicando {item.get('id', 'reel')} en @{cuenta} desde {video_url}...")
+            creation_id = create_reel_container(ig_user_id, access_token, video_url, item.get("caption", ""))
+            wait_for_container(access_token, creation_id)
+            media_id = publish_reel(ig_user_id, access_token, creation_id)
 
             item["publicado"] = True
             item["media_id"] = media_id
