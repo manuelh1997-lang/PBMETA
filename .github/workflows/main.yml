@@ -28,6 +28,8 @@ jobs:
         env:
           IG_USER_ID: ${{ secrets.IG_USER_ID }}
           IG_ACCESS_TOKEN: ${{ secrets.IG_ACCESS_TOKEN }}
+          IG_USER_ID_LINKBOX: ${{ secrets.IG_USER_ID_LINKBOX }}
+          IG_ACCESS_TOKEN_LINKBOX: ${{ secrets.IG_ACCESS_TOKEN_LINKBOX }}
           R2_PUBLIC_BASE_URL: ${{ secrets.R2_PUBLIC_BASE_URL }}
           TZ: America/Argentina/Buenos_Aires
         run: python publicar_reels.py
