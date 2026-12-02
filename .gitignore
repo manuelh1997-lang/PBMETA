@@ -1,4 +1,4 @@
 .env
-API_META.env
+*.env
 __pycache__/
 *.pyc

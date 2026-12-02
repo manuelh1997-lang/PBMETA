@@ -198,28 +198,31 @@ def process_due_reels() -> None:
             print(f"Túnel HTTPS local activo: {public_base_url}")
 
         for item in due_items:
-            video_url = resolve_remote_url(item)
-            if not video_url:
-                rel_video = Path(item["video_path"])
-                video_file = rel_video if rel_video.is_absolute() else (BASE_DIR / rel_video)
-                if not video_file.exists():
-                    print(f"[SKIP] No existe el archivo: {video_file}")
-                    continue
-                rel_url_path = video_file.relative_to(BASE_DIR).as_posix()
-                video_url = f"{public_base_url}/{quote(rel_url_path)}"
+            try:
+                video_url = resolve_remote_url(item)
+                if not video_url:
+                    rel_video = Path(item["video_path"])
+                    video_file = rel_video if rel_video.is_absolute() else (BASE_DIR / rel_video)
+                    if not video_file.exists():
+                        print(f"[SKIP] No existe el archivo: {video_file}")
+                        continue
+                    rel_url_path = video_file.relative_to(BASE_DIR).as_posix()
+                    video_url = f"{public_base_url}/{quote(rel_url_path)}"
 
-            cuenta = item.get("cuenta", "poketbox")
-            ig_user_id, access_token = get_account_credentials(cuenta)
-            print(f"Publicando {item.get('id', 'reel')} en @{cuenta} desde {video_url}...")
-            creation_id = create_reel_container(ig_user_id, access_token, video_url, item.get("caption", ""))
-            wait_for_container(access_token, creation_id)
-            media_id = publish_reel(ig_user_id, access_token, creation_id)
+                cuenta = item.get("cuenta", "poketbox")
+                ig_user_id, access_token = get_account_credentials(cuenta)
+                print(f"Publicando {item.get('id', 'reel')} en @{cuenta} desde {video_url}...")
+                creation_id = create_reel_container(ig_user_id, access_token, video_url, item.get("caption", ""))
+                wait_for_container(access_token, creation_id)
+                media_id = publish_reel(ig_user_id, access_token, creation_id)
 
-            item["publicado"] = True
-            item["media_id"] = media_id
-            item["publicado_en"] = datetime.now(LOCAL_TZ).strftime("%Y-%m-%d %H:%M:%S")
-            save_queue(queue)
-            print(f"[OK] Publicado con media_id={media_id}")
+                item["publicado"] = True
+                item["media_id"] = media_id
+                item["publicado_en"] = datetime.now(LOCAL_TZ).strftime("%Y-%m-%d %H:%M:%S")
+                save_queue(queue)
+                print(f"[OK] Publicado con media_id={media_id}")
+            except Exception as item_exc:
+                print(f"[ERROR] Falló {item.get('id', 'reel')}: {item_exc}", file=sys.stderr)
     finally:
         if tunnel_proc is not None:
             tunnel_proc.terminate()
